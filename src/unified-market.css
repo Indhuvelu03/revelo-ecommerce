@@ -768,8 +768,32 @@ body {
   background: #9e671a;
 }
 
+footer#help {
+  border-top: 3px solid var(--market-blue);
+  background: #17342a;
+  color: #fffefa;
+}
+
+.footer-grid .market-brand {
+  color: #fffefa;
+}
+
+.footer-grid .market-brand em {
+  color: #e7bd69;
+  font-style: normal;
+}
+
+.footer-grid p,
+.footer-grid a:not(.market-brand) {
+  color: #d1dcd4;
+}
+
 .footer-grid strong {
-  color: #254137;
+  color: #fffefa;
+}
+
+.footer-grid a:not(.market-brand):hover {
+  color: #e7bd69;
 }
 
 .catalog-state svg,
