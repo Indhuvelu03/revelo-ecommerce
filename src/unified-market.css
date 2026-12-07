@@ -752,12 +752,12 @@ body {
 }
 
 .trade-visual {
-  background: #f9f5ec;
-  color: #3f594d;
+  background: #17342a;
+  color: #fffefa;
 }
 
 .trade-visual svg {
-  color: var(--market-teal);
+  color: #e7bd69;
 }
 
 .trade-section > div > button {
@@ -766,6 +766,10 @@ body {
 
 .trade-section > div > button:hover {
   background: #9e671a;
+}
+
+.trade-visual strong {
+  color: #e7bd69;
 }
 
 footer#help {
