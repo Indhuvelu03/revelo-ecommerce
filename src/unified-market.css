@@ -902,6 +902,12 @@ body {
     padding: 38px 0 30px;
   }
 
+  .hero-grid {
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
   .hero-grid h1 {
     font-size: 48px;
     letter-spacing: -2.7px;
@@ -937,6 +943,23 @@ body {
 }
 
 @media (max-width: 390px) {
+  .market-nav {
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    gap: 6px;
+  }
+
+  .market-brand {
+    min-width: 0;
+    gap: 8px;
+    font-size: clamp(17px, 5.2vw, 20px);
+  }
+
+  .market-location {
+    gap: 4px;
+    padding: 0 7px;
+    font-size: 11px;
+  }
+
   .market-actions {
     gap: 6px;
   }
@@ -949,6 +972,26 @@ body {
 
   .hero-grid h1 {
     font-size: 42px;
+  }
+}
+
+@media (max-width: 350px) {
+  .market-brand {
+    gap: 7px;
+    font-size: 17px;
+  }
+
+  .market-location {
+    width: 36px;
+    min-height: 36px;
+    justify-content: center;
+    gap: 0;
+    padding: 0;
+    font-size: 0;
+  }
+
+  .market-location svg:last-child {
+    display: none;
   }
 }
 
