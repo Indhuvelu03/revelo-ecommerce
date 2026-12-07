@@ -1,0 +1,391 @@
+.seller-enquiry {
+  scroll-margin-top: 96px;
+  padding: 72px max(24px, calc((100% - 790px) / 2)) 84px;
+  background: #f7f6f1;
+}
+
+.seller-enquiry-intro {
+  margin: 0 auto 26px;
+  max-width: 790px;
+}
+
+.seller-enquiry-kicker {
+  margin: 0;
+  color: #bd8128;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.55px;
+}
+
+.seller-enquiry-intro h2,
+.seller-enquiry-success h2 {
+  margin: 9px 0;
+  color: #17342a;
+  font-family: Manrope, sans-serif;
+  font-size: clamp(30px, 4vw, 42px);
+  letter-spacing: -1.8px;
+}
+
+.seller-enquiry-intro > p:last-child,
+.seller-enquiry-success > p {
+  color: #66726d;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.seller-step-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0 auto 20px;
+  max-width: 790px;
+  padding: 0;
+  list-style: none;
+}
+
+.seller-step-list li {
+  position: relative;
+}
+
+.seller-step-list li:not(:last-child)::after {
+  position: absolute;
+  top: 16px;
+  right: 0;
+  left: 36px;
+  height: 1px;
+  background: #d3cec2;
+  content: '';
+}
+
+.seller-step-list button {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: 0;
+  padding: 0 12px 0 0;
+  background: #f7f6f1;
+  color: #777168;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.seller-step-list button:disabled {
+  opacity: 1;
+}
+
+.seller-step-list button > span {
+  display: grid;
+  width: 33px;
+  height: 33px;
+  flex: 0 0 33px;
+  place-items: center;
+  border: 1px solid #d2ccc0;
+  border-radius: 50%;
+  background: #f7f6f1;
+}
+
+.seller-step-list .is-current button,
+.seller-step-list .is-complete button {
+  color: #17342a;
+}
+
+.seller-step-list .is-current button > span,
+.seller-step-list .is-complete button > span {
+  border-color: #bd8128;
+  background: #bd8128;
+  color: #fff;
+}
+
+.seller-enquiry-card,
+.seller-enquiry-state {
+  max-width: 790px;
+  margin: 0 auto;
+  border: 1px solid #e4e0d6;
+  border-top: 4px solid #bd8128;
+  background: #fffefa;
+  box-shadow: 0 12px 30px rgba(33, 50, 43, .08);
+}
+
+.seller-enquiry-card {
+  padding: 30px;
+}
+
+.seller-form-heading {
+  margin-bottom: 24px;
+}
+
+.seller-form-heading > p {
+  margin: 0 0 6px;
+  color: #bd8128;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.seller-form-heading h3 {
+  margin: 0 0 6px;
+  color: #17342a;
+  font-family: Manrope, sans-serif;
+  font-size: 24px;
+  letter-spacing: -.8px;
+}
+
+.seller-form-heading > span {
+  color: #66726d;
+  font-size: 13px;
+}
+
+.seller-form-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.seller-form-field {
+  display: grid;
+  min-width: 0;
+  gap: 7px;
+  color: #44534d;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.seller-form-field.is-wide {
+  grid-column: 1 / -1;
+}
+
+.seller-form-field b {
+  color: #a53b30;
+}
+
+.seller-form-field input,
+.seller-form-field select,
+.seller-form-field textarea {
+  width: 100%;
+  min-height: 43px;
+  border: 1px solid #d6dcd5;
+  border-radius: 4px;
+  padding: 10px;
+  background: #fffefa;
+  color: #26322d;
+  font-size: 14px;
+}
+
+.seller-form-field textarea {
+  min-height: 88px;
+  resize: vertical;
+}
+
+.seller-form-field small {
+  color: #69766f;
+  font-size: 11px;
+  font-weight: 450;
+  line-height: 1.5;
+}
+
+.seller-form-field small.is-error {
+  color: #a53b30;
+}
+
+.seller-form-notice {
+  margin: 0 0 18px;
+  border-left: 3px solid #bd594c;
+  padding: 11px 13px;
+  background: #fff6f4;
+  color: #87372e;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.seller-form-declaration {
+  display: grid;
+  gap: 17px;
+  margin-top: 22px;
+}
+
+.seller-proof-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px;
+  background: #edf2eb;
+  color: #365448;
+}
+
+.seller-proof-note svg {
+  flex: 0 0 auto;
+  color: #bd8128;
+}
+
+.seller-proof-note p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.seller-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  color: #514c43;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.seller-consent input {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  margin: 2px 0 0;
+  accent-color: #bd8128;
+}
+
+.seller-honeypot {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.seller-form-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 27px;
+  padding-top: 19px;
+  border-top: 1px solid #e7e9e4;
+}
+
+.seller-form-primary,
+.seller-form-secondary {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid #bd8128;
+  padding: 0 16px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.seller-form-primary {
+  background: #bd8128;
+  color: #fff;
+}
+
+.seller-form-primary:hover:not(:disabled) {
+  background: #9e671a;
+}
+
+.seller-form-secondary {
+  border-color: #d5dbd5;
+  background: #fffefa;
+  color: #34453d;
+}
+
+.seller-enquiry-state {
+  display: flex;
+  min-height: 100px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px;
+  color: #66726d;
+}
+
+.seller-enquiry-state.is-error {
+  color: #87372e;
+}
+
+.seller-enquiry-state p {
+  margin: 0;
+}
+
+.seller-enquiry-success {
+  text-align: center;
+}
+
+.seller-enquiry-success > svg {
+  color: #258675;
+}
+
+.seller-reference-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+  text-align: left;
+}
+
+.seller-reference-list > div {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  border: 1px solid #e3e5dc;
+  padding: 13px;
+  background: #faf9f4;
+}
+
+.seller-reference-list span {
+  color: #758078;
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.seller-reference-list strong {
+  overflow-wrap: anywhere;
+  color: #17342a;
+  font-size: 13px;
+}
+
+.seller-enquiry-success .seller-form-secondary {
+  margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+  .seller-enquiry {
+    padding: 54px 16px 60px;
+  }
+
+  .seller-enquiry-card {
+    padding: 22px 17px;
+  }
+
+  .seller-step-list button {
+    gap: 6px;
+    font-size: 10px;
+  }
+
+  .seller-step-list button > span {
+    width: 29px;
+    height: 29px;
+    flex-basis: 29px;
+  }
+
+  .seller-step-list li:not(:last-child)::after {
+    top: 14px;
+    left: 32px;
+  }
+
+  .seller-form-fields,
+  .seller-reference-list {
+    grid-template-columns: 1fr;
+  }
+
+  .seller-form-field.is-wide {
+    grid-column: auto;
+  }
+
+  .seller-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .seller-form-primary,
+  .seller-form-secondary {
+    width: 100%;
+  }
+}

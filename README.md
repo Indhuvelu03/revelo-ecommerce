@@ -34,4 +34,8 @@ It creates or refreshes six sample cars under a dedicated local demo dealership;
 ## Build
 
 Run `npm run build` to create the production bundle in `dist`.
+
+## Deploy to Vercel
+
+Import this repository with its root directory set to the repository root. Vercel can use `npm run build` and `dist` as the output directory. Set `VITE_API_BASE_URL` to the deployed backend's public API URL (ending in `/api/public`) in the Vercel project environment variables; without it, the site shell deploys but inventory, enquiries, and admin requests cannot reach the backend.
 # revelo-ecommerce

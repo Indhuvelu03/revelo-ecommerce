@@ -1,0 +1,1361 @@
+.popular-makes {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+  padding-top: 40px;
+}
+
+.popular-makes h2 {
+  margin: 7px 0 0;
+  color: #17342a;
+  font-family: Manrope, sans-serif;
+  font-size: 19px;
+  letter-spacing: -.7px;
+}
+
+.popular-makes-list {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 2px 0 8px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.popular-makes-list::-webkit-scrollbar {
+  display: none;
+}
+
+.popular-makes-list button {
+  display: inline-flex;
+  min-width: max-content;
+  min-height: 48px;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #d5dbd5;
+  border-radius: 999px;
+  padding: 0 15px;
+  background: #fffefa;
+  color: #42564d;
+  font-size: 13px;
+  font-weight: 750;
+  transition: border-color .16s ease, background .16s ease, color .16s ease;
+}
+
+.popular-makes-list button svg {
+  color: #8e7650;
+}
+
+.popular-makes-list button:hover,
+.popular-makes-list button.is-active {
+  border-color: #bd8128;
+  background: #fbf3e3;
+  color: #8b5918;
+}
+
+.popular-makes-list button.is-active svg,
+.popular-makes-list button:hover svg {
+  color: #bd8128;
+}
+
+.trade-section > div > button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 8px;
+  margin-top: 21px;
+  border: 0;
+  padding: 0 17px;
+  background: #bd8128;
+  color: #fffdf5;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.trade-section > div > button:hover {
+  background: #9e671a;
+}
+
+@media (max-width: 760px) {
+  .popular-makes {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding-top: 32px;
+  }
+
+  .popular-makes-list button {
+    min-height: 44px;
+  }
+}
+
+:root {
+  --market-blue: #bd8128;
+  --market-blue-dark: #17342a;
+  --market-teal: #77947f;
+  --market-page: #f7f6f1;
+  --market-line: #d5dbd5;
+}
+
+body {
+  background: var(--market-page);
+}
+
+.market-header {
+  border-bottom: 1px solid var(--market-line);
+  background: #fffefa;
+  box-shadow: 0 2px 12px rgba(28, 50, 40, .06);
+}
+
+.market-nav {
+  position: relative;
+  height: 78px;
+  gap: 18px;
+}
+
+.market-brand {
+  flex: 0 0 auto;
+  color: var(--market-blue-dark);
+  font-size: 24px;
+}
+
+.market-brand > span:last-child span {
+  color: var(--market-blue);
+}
+
+.brand-mark {
+  border-radius: 7px;
+  background: var(--market-blue);
+}
+
+.market-location {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 7px;
+  min-height: 42px;
+  border: 0;
+  border-radius: 9px;
+  padding: 0 13px;
+  background: #f3f1e9;
+  color: #203c31;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.market-location svg:first-child {
+  color: var(--market-blue);
+}
+
+.market-links {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(12px, 1.8vw, 26px);
+  min-width: 0;
+  margin-left: 4px;
+}
+
+.market-links > a,
+.buy-menu-trigger {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: #36473e;
+  font-size: 15px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.market-links > a:hover,
+.buy-menu-trigger:hover,
+.buy-menu-trigger.is-open {
+  color: var(--market-blue);
+}
+
+.buy-menu-anchor {
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+}
+
+.buy-menu-trigger.is-open svg {
+  transform: rotate(180deg);
+}
+
+.mega-menu {
+  position: absolute;
+  z-index: 25;
+  top: 100%;
+  left: 50%;
+  display: grid;
+  width: min(1050px, calc(100vw - 40px));
+  height: 460px;
+  max-height: calc(100vh - 90px);
+  min-height: 0;
+  grid-template-columns: 300px minmax(0, 1fr);
+  overflow: hidden;
+  transform: translateX(-50%);
+  border: 1px solid #e6e3d9;
+  border-radius: 0 0 15px 15px;
+  background: #fffefa;
+  box-shadow: 0 20px 50px rgba(28, 46, 37, .16);
+}
+
+.mega-menu-categories {
+  min-height: 0;
+  overflow-y: auto;
+  padding: 20px 14px;
+  background: #f3f2ed;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.mega-menu-categories::-webkit-scrollbar,
+.mega-menu-content::-webkit-scrollbar {
+  display: none;
+}
+
+.mega-menu-location {
+  display: grid;
+  gap: 5px;
+  padding: 3px 12px 15px;
+}
+
+.mega-menu-location strong {
+  color: #20392e;
+  font-size: 15px;
+}
+
+.mega-menu-location span {
+  color: #737c75;
+  font-size: 12px;
+}
+
+.mega-menu-categories > button {
+  display: flex;
+  width: 100%;
+  min-height: 52px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border: 0;
+  border-radius: 8px;
+  padding: 0 12px;
+  background: transparent;
+  color: #39483f;
+  text-align: left;
+  font-size: 15px;
+}
+
+.mega-menu-categories > button:hover,
+.mega-menu-categories > button.is-active {
+  background: #fffefa;
+  color: var(--market-blue);
+}
+
+.mega-menu-content {
+  min-height: 0;
+  overflow-y: auto;
+  padding: 30px 34px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.mega-menu-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.mega-menu-heading h2 {
+  margin: 0;
+  color: #20392e;
+  font-family: Manrope, sans-serif;
+  font-size: 22px;
+}
+
+.mega-menu-heading span {
+  color: #788078;
+  font-size: 12px;
+}
+
+.mega-menu-items {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 22px;
+}
+
+.mega-menu-items button {
+  display: flex;
+  min-height: 55px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border: 0;
+  border-bottom: 1px solid #eeece5;
+  padding: 0 2px;
+  background: transparent;
+  color: #36443b;
+  text-align: left;
+  font-size: 15px;
+}
+
+.mega-menu-items button svg {
+  flex: 0 0 auto;
+  color: var(--market-blue);
+}
+
+.mega-menu-items button:hover {
+  color: var(--market-blue);
+}
+
+.market-actions {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-help {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #31483b;
+  font-size: 12px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.header-help svg {
+  color: var(--market-blue);
+}
+
+.shortlist-button,
+.menu-button {
+  border-color: var(--market-line);
+  background: #fffefa;
+  color: var(--market-blue-dark);
+}
+
+.shortlist-button span {
+  background: var(--market-blue);
+}
+
+.search-panel {
+  width: 100%;
+  max-width: 720px;
+  min-width: 190px;
+  grid-template-columns: minmax(0, 1fr) 44px;
+  gap: 6px;
+  margin: 27px 0 0;
+  padding: 5px 6px 5px 15px;
+  border: 1px solid #d8dcd4;
+  border-radius: 8px;
+  background: #fffefa;
+  box-shadow: 0 8px 24px rgba(33, 50, 43, .08);
+}
+
+.search-panel .search-main {
+  min-width: 0;
+  gap: 10px;
+  padding: 0;
+  border: 0;
+  color: #53625a;
+}
+
+.search-main svg {
+  color: var(--market-blue);
+}
+
+.search-main input {
+  min-width: 0;
+  height: 40px;
+  color: #26322d;
+  font-size: 14px;
+}
+
+.search-main input::placeholder {
+  color: #778078;
+}
+
+.search-submit {
+  min-width: 42px;
+  height: 40px;
+  padding: 0;
+  border-radius: 6px;
+  background: var(--market-blue);
+  color: #fff;
+}
+
+.search-submit:hover {
+  background: #9e671a;
+}
+
+.market-hero {
+  padding: 64px 0 58px;
+  background: linear-gradient(120deg, #e8eee9 0%, #fffefa 57%, #e9e5d9 100%);
+}
+
+.hero-grid {
+  min-height: 330px;
+  grid-template-columns: 1.15fr .85fr;
+  gap: 58px;
+}
+
+.hero-kicker,
+.section-kicker {
+  color: var(--market-blue);
+}
+
+.hero-kicker svg {
+  color: var(--market-teal);
+}
+
+.hero-grid h1 {
+  max-width: 630px;
+  color: #17342a;
+  font-size: clamp(42px, 5vw, 66px);
+  letter-spacing: -3.4px;
+  line-height: 1.04;
+}
+
+.hero-grid h1 em {
+  color: var(--market-blue);
+}
+
+.hero-copy {
+  max-width: 540px;
+  color: #52625b;
+  font-size: 16px;
+}
+
+.hero-trust {
+  color: #3e594c;
+}
+
+.hero-trust svg {
+  color: var(--market-teal);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 11px;
+  margin-top: 25px;
+}
+
+.hero-actions a,
+.hero-actions button {
+  display: inline-flex;
+  min-height: 45px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid var(--market-blue);
+  border-radius: 6px;
+  padding: 0 17px;
+  background: var(--market-blue);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.hero-actions a:hover,
+.hero-actions button:hover {
+  background: #9e671a;
+}
+
+.hero-actions button {
+  border-color: #d5dbd5;
+  background: #fff;
+  color: var(--market-blue-dark);
+}
+
+.hero-actions button:hover {
+  border-color: var(--market-blue);
+  background: #fbf3e3;
+}
+
+.hero-vehicle {
+  min-height: 300px;
+  background: #17342a;
+  color: #eac165;
+}
+
+.hero-vehicle > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero-vehicle > svg {
+  color: #fffdf5;
+}
+
+.hero-vehicle::after {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(23, 52, 42, .78), rgba(23, 52, 42, .08) 72%);
+  content: '';
+}
+
+.hero-glow {
+  border-color: rgba(234, 193, 101, .36);
+  box-shadow: 0 0 0 45px rgba(234, 193, 101, .09), 0 0 0 90px rgba(234, 193, 101, .05);
+}
+
+.popular-makes {
+  padding-top: 30px;
+}
+
+.popular-makes h2 {
+  color: #17342a;
+}
+
+.popular-makes-list button {
+  border-color: #d5dbd5;
+  color: #42564d;
+}
+
+.popular-makes-list button svg {
+  color: #8e7650;
+}
+
+.popular-makes-list button:hover,
+.popular-makes-list button.is-active {
+  border-color: var(--market-blue);
+  background: #fbf3e3;
+  color: var(--market-blue);
+}
+
+.popular-makes-list button.is-active svg,
+.popular-makes-list button:hover svg {
+  color: var(--market-blue);
+}
+
+.browse-section {
+  padding-top: 54px;
+}
+
+.browse-heading h2,
+.trade-section h2 {
+  color: #17342a;
+}
+
+.result-count,
+.filter-panel,
+.vehicle-card,
+.detail-buybox {
+  border-color: var(--market-line);
+  background: #fffefa;
+}
+
+.market-grid {
+  grid-template-columns: 254px minmax(0, 1fr);
+  gap: 25px;
+  margin-top: 26px;
+}
+
+.vehicle-card,
+.filter-panel,
+.result-count,
+.sort-button,
+.mobile-filter-button {
+  border-radius: 12px;
+}
+
+.filter-panel > label {
+  font-size: 13px;
+}
+
+.vehicle-card h3 {
+  font-size: 18px;
+}
+
+.vehicle-specs,
+.browse-toolbar {
+  font-size: 13px;
+}
+
+.vehicle-year {
+  font-size: 12px;
+}
+
+.filter-panel {
+  position: sticky;
+  top: 174px;
+}
+
+.filter-title p {
+  color: var(--market-blue);
+}
+
+.filter-title h2 {
+  color: #17342a;
+}
+
+.filter-panel select {
+  border-color: var(--market-line);
+  background: #fffefa;
+}
+
+.quality-promise {
+  background: #edf2eb;
+  color: #365448;
+}
+
+.quality-promise svg,
+.vehicle-specs svg,
+.detail-grid svg {
+  color: var(--market-teal);
+}
+
+.vehicle-card:hover {
+  box-shadow: 0 14px 28px rgba(32, 47, 40, .12);
+}
+
+.car-visual {
+  min-height: 190px;
+  overflow: hidden;
+  background: #e6e9e3;
+  color: #789286;
+}
+
+.car-visual img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.illustrative-photo-label {
+  position: absolute;
+  right: 9px;
+  bottom: 10px;
+  z-index: 1;
+  border-radius: 4px;
+  padding: 5px 7px;
+  background: rgba(23, 52, 42, .88);
+  color: #fffefa;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.demo-vehicle-label {
+  background: rgba(121, 61, 39, .94);
+}
+
+.demo-listing-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0 0 16px;
+  border: 1px solid #e6c799;
+  border-radius: 8px;
+  padding: 12px 14px;
+  background: #fff6e8;
+  color: #664a2b;
+}
+
+.demo-listing-notice svg {
+  flex: 0 0 auto;
+  margin-top: 1px;
+  color: #a56c1d;
+}
+
+.demo-listing-notice p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.demo-listing-notice strong {
+  margin-right: 5px;
+  color: #593919;
+}
+
+.demo-listing-notice.is-compact {
+  margin: 18px 0 0;
+  padding: 10px 12px;
+}
+
+.demo-enquiry-disabled {
+  margin: 18px 0 0;
+  border-top: 1px solid #e6e3d9;
+  padding-top: 14px;
+  color: #664a2b;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.checked-label,
+.detail-verified {
+  background: rgba(23, 52, 42, .92);
+}
+
+.vehicle-year {
+  color: var(--market-blue);
+}
+
+.card-bottom button,
+.filter-title button {
+  color: var(--market-blue);
+}
+
+.market-process {
+  background: #f3f1e9;
+  color: #17342a;
+}
+
+.market-process h2 {
+  color: #17342a;
+}
+
+.process-grid article {
+  border: 1px solid #e1e3dc;
+  border-radius: 12px;
+  background: #fffefa;
+  box-shadow: 0 8px 22px rgba(32, 47, 40, .05);
+}
+
+.process-grid h3 {
+  color: #20392e;
+}
+
+.process-grid p {
+  color: #53625a;
+}
+
+.market-process .section-kicker {
+  color: #9e671a;
+}
+
+.process-grid span {
+  color: #bd8128;
+}
+
+.trade-section {
+  border: 1px solid #ddd7c8;
+  background: #e9e1d1;
+}
+
+.trade-visual {
+  background: #f9f5ec;
+  color: #3f594d;
+}
+
+.trade-visual svg {
+  color: var(--market-teal);
+}
+
+.trade-section > div > button {
+  background: var(--market-blue);
+}
+
+.trade-section > div > button:hover {
+  background: #9e671a;
+}
+
+.footer-grid strong {
+  color: #254137;
+}
+
+.catalog-state svg,
+.detail-grid svg {
+  color: var(--market-blue);
+}
+
+.catalog-state-image {
+  width: min(220px, 100%);
+  height: 118px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.catalog-state button,
+.back-button,
+.page-status button {
+  border-color: var(--market-blue);
+  color: var(--market-blue);
+}
+
+.detail-buybox h1,
+.detail-description h2,
+.enquiry-form h2 {
+  color: #17342a;
+}
+
+.buybox-trust {
+  color: #3e594c;
+}
+
+.buybox-trust svg {
+  color: var(--market-teal);
+}
+
+.enquiry-form button,
+.apply-filter {
+  background: var(--market-blue);
+}
+
+.enquiry-form button:hover,
+.apply-filter:hover {
+  background: #9e671a;
+}
+
+@media (max-width: 920px) and (min-width: 761px) {
+  .market-nav {
+    gap: 11px;
+  }
+
+  .market-links {
+    gap: 12px;
+  }
+
+  .header-help {
+    font-size: 0;
+  }
+
+  .market-location {
+    padding: 0 9px;
+  }
+}
+
+@media (max-width: 760px) {
+  .market-nav {
+    display: grid;
+    height: auto;
+    grid-template-columns: 1fr auto auto;
+    gap: 8px;
+    padding-top: 9px;
+    padding-bottom: 9px;
+  }
+
+  .market-brand {
+    font-size: 21px;
+  }
+
+  .market-location {
+    min-height: 36px;
+    padding: 0 9px;
+    font-size: 11px;
+  }
+
+  .market-links {
+    display: none;
+  }
+
+  .market-actions {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .header-help {
+    display: none;
+  }
+
+  .menu-button {
+    display: inline-flex;
+  }
+
+  .mobile-links {
+    display: grid;
+    gap: 0;
+    border-top: 1px solid var(--market-line);
+    padding: 8px 20px 12px;
+    background: #fffefa;
+  }
+
+  .mobile-links a,
+  .mobile-links button {
+    display: flex;
+    width: 100%;
+    min-height: 43px;
+    align-items: center;
+    border: 0;
+    border-bottom: 1px solid #eeece5;
+    padding: 10px 0;
+    background: transparent;
+    color: #34453d;
+    font-size: 14px;
+    font-weight: 750;
+    text-align: left;
+  }
+
+  .mega-menu {
+    display: none;
+  }
+
+  .market-hero {
+    padding: 38px 0 30px;
+  }
+
+  .hero-grid h1 {
+    font-size: 48px;
+    letter-spacing: -2.7px;
+  }
+
+  .hero-vehicle {
+    min-height: 210px;
+  }
+
+  .hero-vehicle > img {
+    object-position: center 58%;
+  }
+
+  .search-panel {
+    margin-top: 20px;
+  }
+
+  .popular-makes {
+    padding-top: 26px;
+  }
+
+  .browse-section {
+    padding-top: 38px;
+  }
+
+  .filter-panel {
+    position: static;
+  }
+
+  .detail-image .car-visual img {
+    height: 270px;
+  }
+}
+
+@media (max-width: 390px) {
+  .market-actions {
+    gap: 6px;
+  }
+
+  .shortlist-button,
+  .menu-button {
+    width: 36px;
+    height: 36px;
+  }
+
+  .hero-grid h1 {
+    font-size: 42px;
+  }
+}
+
+.detail-layout {
+  grid-template-columns: minmax(0, 1fr) minmax(290px, 360px);
+  align-items: start;
+  gap: clamp(22px, 3vw, 36px);
+}
+
+.detail-layout > section {
+  min-width: 0;
+}
+
+.detail-image {
+  min-height: 0;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.detail-image .car-visual {
+  position: absolute;
+  inset: 0;
+  min-height: 0;
+}
+
+.detail-image .car-visual img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.detail-buybox {
+  position: sticky;
+  top: 100px;
+  min-width: 0;
+  border-radius: 14px;
+  padding: clamp(20px, 2.5vw, 28px);
+  box-shadow: 0 12px 30px rgba(32, 47, 40, .08);
+}
+
+.detail-buybox h1 {
+  overflow-wrap: anywhere;
+}
+
+.demo-listing-notice p {
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .detail-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .detail-buybox {
+    position: static;
+  }
+}
+
+@media (max-width: 760px) {
+  .detail-image {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+.saved-panel-backdrop {
+  position: fixed;
+  z-index: 80;
+  inset: 0;
+  display: flex;
+  justify-content: flex-end;
+  background: rgba(18, 35, 28, .48);
+  overscroll-behavior: contain;
+}
+
+.saved-cars-panel {
+  display: flex;
+  width: min(520px, 100%);
+  height: 100%;
+  flex-direction: column;
+  overflow-y: auto;
+  padding: 24px;
+  background: #fffefa;
+  color: #17342a;
+  box-shadow: -16px 0 48px rgba(18, 35, 28, .18);
+}
+
+.saved-panel-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 20px;
+}
+
+.saved-panel-heading h2 {
+  margin: 7px 0 0;
+  font-family: Manrope, sans-serif;
+  font-size: 24px;
+  letter-spacing: -.8px;
+}
+
+.saved-panel-close {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid var(--market-line);
+  border-radius: 50%;
+  background: #fffefa;
+  color: #244137;
+}
+
+.saved-panel-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 1px solid var(--market-line);
+}
+
+.saved-panel-tabs button {
+  display: flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: #65716b;
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.saved-panel-tabs button.is-active {
+  border-bottom-color: var(--market-blue);
+  color: #17342a;
+}
+
+.saved-panel-tabs span {
+  display: grid;
+  min-width: 22px;
+  height: 22px;
+  place-items: center;
+  border-radius: 50%;
+  background: #f0eee6;
+  color: #6f5a36;
+  font-size: 11px;
+}
+
+.saved-panel-content {
+  padding-top: 18px;
+}
+
+.saved-panel-note,
+.saved-panel-message {
+  margin: 0 0 16px;
+  color: #65716b;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.saved-panel-alert {
+  margin: 14px 0 0;
+  border: 1px solid #e6c799;
+  border-radius: 8px;
+  padding: 10px 12px;
+  background: #fff6e8;
+  color: #664a2b;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.saved-panel-empty {
+  display: grid;
+  justify-items: center;
+  padding: 42px 18px;
+  border: 1px dashed #d5dbd5;
+  border-radius: 12px;
+  background: #f8f7f2;
+  text-align: center;
+}
+
+.saved-panel-empty > svg {
+  color: var(--market-blue);
+}
+
+.saved-panel-empty h3 {
+  margin: 13px 0 4px;
+  font-family: Manrope, sans-serif;
+  font-size: 18px;
+}
+
+.saved-panel-empty p {
+  max-width: 300px;
+  margin: 0;
+  color: #65716b;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.saved-vehicle-list,
+.tracked-enquiry-list {
+  display: grid;
+  gap: 12px;
+}
+
+.saved-vehicle-row {
+  display: flex;
+  gap: 14px;
+  border: 1px solid var(--market-line);
+  border-radius: 12px;
+  padding: 12px;
+  background: #fffefa;
+}
+
+.saved-vehicle-image {
+  position: relative;
+  width: 118px;
+  height: 88px;
+  min-height: 88px;
+  flex: 0 0 118px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #e6e9e3;
+}
+
+.saved-vehicle-image img {
+  width: 100%;
+  height: 88px;
+  object-fit: cover;
+}
+
+.saved-vehicle-image .illustrative-photo-label {
+  right: 4px;
+  bottom: 4px;
+  padding: 3px 4px;
+  font-size: 8px;
+}
+
+.saved-vehicle-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.saved-vehicle-info > p {
+  margin: 0 0 4px;
+  color: #8c651f;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .6px;
+}
+
+.saved-vehicle-info h3 {
+  margin: 0 0 5px;
+  color: #17342a;
+  font-family: Manrope, sans-serif;
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+.saved-vehicle-info > strong {
+  color: #17342a;
+  font-size: 14px;
+}
+
+.saved-vehicle-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.saved-vehicle-actions button {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: #8b5918;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.saved-vehicle-actions button:last-child {
+  color: #69766f;
+}
+
+.saved-panel-refresh {
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 16px;
+  border: 1px solid var(--market-line);
+  border-radius: 8px;
+  padding: 0 12px;
+  background: #fffefa;
+  color: #3e594c;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.saved-panel-refresh:disabled {
+  cursor: wait;
+  opacity: .65;
+}
+
+.tracked-enquiry-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 8px 14px;
+  border: 1px solid var(--market-line);
+  border-radius: 12px;
+  padding: 15px;
+  background: #fffefa;
+}
+
+.tracked-enquiry-kicker {
+  margin: 0 0 5px;
+  color: #8c651f;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .7px;
+}
+
+.tracked-enquiry-card h3 {
+  margin: 0;
+  color: #17342a;
+  font-family: Manrope, sans-serif;
+  font-size: 15px;
+}
+
+.tracked-enquiry-status {
+  border-radius: 999px;
+  padding: 5px 8px;
+  background: #edf2eb;
+  color: #365448;
+  font-size: 10px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.tracked-enquiry-status.is-error {
+  background: #fff0ee;
+  color: #9b4134;
+}
+
+.tracked-enquiry-card small,
+.tracked-enquiry-error {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: #748078;
+  font-size: 11px;
+}
+
+.tracked-enquiry-error {
+  color: #9b4134;
+}
+
+.tracked-enquiry-remove {
+  display: inline-flex;
+  grid-column: 1 / -1;
+  width: max-content;
+  align-items: center;
+  gap: 5px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: #69766f;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+@media (max-width: 520px) {
+  .saved-cars-panel {
+    padding: 18px 15px;
+  }
+
+  .saved-panel-heading h2 {
+    font-size: 21px;
+  }
+
+  .saved-vehicle-row {
+    gap: 10px;
+    padding: 9px;
+  }
+
+  .saved-vehicle-image {
+    width: 92px;
+    height: 78px;
+    min-height: 78px;
+    flex-basis: 92px;
+  }
+
+  .saved-vehicle-image img {
+    height: 78px;
+  }
+
+  .tracked-enquiry-card {
+    grid-template-columns: 1fr;
+  }
+
+  .tracked-enquiry-status {
+    justify-self: start;
+  }
+}
