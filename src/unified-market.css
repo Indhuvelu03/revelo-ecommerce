@@ -770,30 +770,33 @@ body {
 
 footer#help {
   border-top: 3px solid var(--market-blue);
-  background: #17342a;
-  color: #fffefa;
+  background: #e9e1d1;
+  color: #17342a;
 }
 
 .footer-grid .market-brand {
-  color: #fffefa;
+  color: #17342a;
 }
 
 .footer-grid .market-brand em {
-  color: #e7bd69;
+  color: var(--market-blue);
   font-style: normal;
 }
 
-.footer-grid p,
+.footer-grid p {
+  color: #52625b;
+}
+
 .footer-grid a:not(.market-brand) {
-  color: #d1dcd4;
+  color: #42564d;
 }
 
 .footer-grid strong {
-  color: #fffefa;
+  color: #17342a;
 }
 
 .footer-grid a:not(.market-brand):hover {
-  color: #e7bd69;
+  color: #9e671a;
 }
 
 .catalog-state svg,
